@@ -12,5 +12,11 @@
   "migrations": [
     { "tag": "v1", "new_sqlite_classes": ["GarminMCP"] }
   ],
+  "kv_namespaces": [
+    {
+      "binding": "OAUTH_KV",
+      "id": "REPLACE_WITH_OAUTH_KV_NAMESPACE_ID"
+    }
+  ],
   "observability": { "enabled": true }
 }
